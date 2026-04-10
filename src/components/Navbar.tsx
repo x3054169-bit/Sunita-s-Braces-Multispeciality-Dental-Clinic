@@ -1,8 +1,8 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { Menu, X, ArrowRight } from 'lucide-react';
-import { Button } from '@/components/ui/button';
-import { useScroll } from '@/hooks/use-scroll';
+import { Button } from '@/components/ui/button.tsx';
+import { useScroll } from '@/hooks/use-scroll.ts';
 import { NAV_LINKS } from '@/constants';
 
 export default function Navbar() {

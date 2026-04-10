@@ -1,6 +1,6 @@
 import { motion } from 'motion/react';
 import { FEATURES } from '@/constants';
-import { cn } from '@/lib/utils';
+import { cn } from '@/lib/utils.ts';
 
 export default function WhyUs() {
   return (

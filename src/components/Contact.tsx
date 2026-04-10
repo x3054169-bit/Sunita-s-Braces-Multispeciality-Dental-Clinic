@@ -1,8 +1,8 @@
 import { motion } from 'motion/react';
 import { ArrowRight } from 'lucide-react';
-import { Button } from '@/components/ui/button';
+import { Button } from '@/components/ui/button.tsx';
 import { CONTACT_INFO } from '@/constants';
-import { cn } from '@/lib/utils';
+import { cn } from '@/lib/utils.ts';
 
 export default function Contact() {
   return (

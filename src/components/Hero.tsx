@@ -1,6 +1,6 @@
 import { motion } from 'motion/react';
 import { Star, ArrowRight, Play } from 'lucide-react';
-import { Button } from '@/components/ui/button';
+import { Button } from '@/components/ui/button.tsx';
 
 export default function Hero() {
   return (

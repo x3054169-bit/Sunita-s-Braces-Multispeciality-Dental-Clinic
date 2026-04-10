@@ -1,6 +1,6 @@
 import { motion } from 'motion/react';
 import { ArrowUpRight } from 'lucide-react';
-import { Card, CardTitle, CardDescription } from '@/components/ui/card';
+import { Card, CardTitle, CardDescription } from '@/components/ui/card.tsx';
 import { SERVICES } from '@/constants';
 
 export default function Services() {
